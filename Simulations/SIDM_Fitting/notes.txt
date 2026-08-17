@@ -1,0 +1,13 @@
+Created: Monday, 17-08-2026 22:27:26
+
+# HaloModel
+# NFW
+# EoS
+# HProfile
+# SIDM
+# obs
+distance = 4.66 Mpc
+std_major = 65.2 arcsec
+std_minor = 53.7 arcsec
+PA = -76.0 deg
+
